@@ -1,15 +1,9 @@
-import { Sequelize } from 'sequelize';
-
-export const sequelize = new Sequelize('localdb', 'postgres', 'password', {
-  host: 'localhost',
-  dialect: 'postgres',
-});
-
+import {sequelize} from '../db'
 export const connectDB = async () => {
   try {
     await sequelize.authenticate();
-    console.log('✅ Database connected successfully');
+    console.log('Database connected successfully!!!!!!');
   } catch (error) {
-    console.error('❌ Database connection failed:', error);
+    console.error('Database connection failed!!!!!!!!!');
   }
-};
+}

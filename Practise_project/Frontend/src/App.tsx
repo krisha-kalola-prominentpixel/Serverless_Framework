@@ -1,16 +1,12 @@
-import { useEffect, useState } from 'react';
-import axios from 'axios';
+import UserTable from './components/userTable';
 
 function App() {
-  const [message, setMessage] = useState('');
-
-  useEffect(() => {
-    axios.get('http://localhost:3000/')
-      .then(res => setMessage(res.data))
-      .catch(err => console.error(err));
-  }, []);
-
-  return <h1>{message}</h1>;
+  return (
+    <div style={{ padding: '20px' }}>
+      <h1>User List</h1>
+      <UserTable />
+    </div>
+  );
 }
 
 export default App;
