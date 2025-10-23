@@ -1,0 +1,16 @@
+service: local-serverless-api
+
+plugins:
+  - serverless-offline
+
+provider:
+  name: aws
+  runtime: nodejs18.x
+  stage: dev
+  region: us-east-1
+
+functions:
+  app:
+    handler: src/handler.handler
+    events:
+      - httpApi: '*'
